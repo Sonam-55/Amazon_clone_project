@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Electronics - Amazon Clone</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-search">
+     <a href="index.html" style="display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:white;font-size:32px;font-weight:700;line-height:1;font-family:Arial,sans-serif;">
+  amazon
+  <svg viewBox="0 0 100 25" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:95px;height:20px;margin-top:-2px;">
+    <path d="M10 10 C35 25,65 25,90 10" fill="none" stroke="#ff9900" stroke-width="4" stroke-linecap="round"/>
+    <path d="M82 8 L92 10 L84 17" fill="none" stroke="#ff9900" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</a>
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="Search products, brands and more">
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+    <div class="header-right">
+      <nav class="header-actions">
+        <a href="index.html" class="btn link">🏠 Home</a>
+        <a href="signup.html" class="btn link">Sign Up</a>
+        <a href="cart.html" class="cart-link">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <nav class="categories">
+    <ul>
+      <li><a href="cosmetics.html">Cosmetics</a></li>
+      <li><a href="electronics.html">Electronics</a></li>
+      <li><a href="fashion-men.html">Fashion – Men</a></li>
+      <li><a href="fashion-women.html">Fashion – Women</a></li>
+      <li><a href="cars.html">Cars</a></li>
+      <li><a href="bikes.html">Bikes</a></li>
+      <li><a href="bedding-decor.html">Bedding & Decor</a></li>
+      <li><a href="appliances.html">Appliances</a></li>
+      <li><a href="fitness.html">Fitness</a></li>
+      <li><a href="automotive.html">Automotive</a></li>
+     </ul>
+  </nav>
+  <main>
+    <h1 style="padding:16px">Electronics</h1>
+    <div class="grid">
+      <div class="product-card" data-id="el1" data-name="Wireless Headphones" data-price="59.99"><img src="../images/wireless-headphones.jpg" alt="headphones"><h3>Wireless Headphones</h3><p class="price">$59.99</p><button class="add-to-cart">Add to cart</button></div>
+      <div class="product-card" data-id="el2" data-name="Smart Watch" data-price="99.99"><img src="../images/smart-watch.jpg" alt="watch"><h3>Smart Watch</h3><p class="price">$99.99</p><button class="add-to-cart">Add to cart</button></div>
+      <div class="product-card" data-id="el3" data-name="Bluetooth Speaker" data-price="29.99"><img src="../images/bluetooth-speaker.jpg" alt="speaker"><h3>Bluetooth Speaker</h3><p class="price">$29.99</p><button class="add-to-cart">Add to cart</button></div>
+      <div class="product-card" data-id="el4" data-name="USB-C Charger" data-price="15.99"><img src="../images/usb-c-charger.jpg" alt="charger"><h3>USB-C Charger</h3><p class="price">$15.99</p><button class="add-to-cart">Add to cart</button></div>
+      <div class="product-card" data-id="el5" data-name="HD Webcam" data-price="39.99"><img src="../images/hd-webcam.jpg" alt="webcam"><h3>HD Webcam</h3><p class="price">$39.99</p><button class="add-to-cart">Add to cart</button></div>
+      <div class="product-card" data-id="el6" data-name="Portable SSD" data-price="79.99"><img src="../images/portable-ssd.jpg" alt="ssd"><h3>Portable SSD</h3><p class="price">$79.99</p><button class="add-to-cart">Add to cart</button></div>
+      <div class="product-card" data-id="el7" data-name="Wireless Mouse" data-price="12.99"><img src="../images/wireless-mouse.jpg" alt="mouse"><h3>Wireless Mouse</h3><p class="price">$12.99</p><button class="add-to-cart">Add to cart</button></div>
+      <div class="product-card" data-id="el8" data-name="Gaming Keyboard" data-price="49.99"><img src="../images/gaming-keyboard.jpg" alt="keyboard"><h3>Gaming Keyboard</h3><p class="price">$49.99</p><button class="add-to-cart">Add to cart</button></div>
+    </div>
+  </main>
+  
+</body>
+</html>

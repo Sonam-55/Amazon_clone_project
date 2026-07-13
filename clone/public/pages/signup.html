@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sign Up - Amazon Clone</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-search">
+     <a href="index.html" style="display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:white;font-size:32px;font-weight:700;line-height:1;font-family:Arial,sans-serif;">
+  amazon
+  <svg viewBox="0 0 100 25" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:95px;height:20px;margin-top:-2px;">
+    <path d="M10 10 C35 25,65 25,90 10" fill="none" stroke="#ff9900" stroke-width="4" stroke-linecap="round"/>
+    <path d="M82 8 L92 10 L84 17" fill="none" stroke="#ff9900" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</a>
+    </div>
+    <div class="header-right">
+      <nav class="header-actions">
+        <a href="index.html" class="btn link">🏠 Home</a>
+        <a href="signup.html" class="btn link">Sign Up</a>
+        <a href="cart.html" class="cart-link">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main style="max-width:420px;margin:24px auto;padding:16px;background:#fff;border-radius:6px">
+    <h2>Create account</h2>
+    <form id="signup-form">
+      <label>Full name<br><input type="text" id="su-name" required></label><br><br>
+      <label>Email<br><input type="email" id="su-email" required></label><br><br>
+      <label>Password<br><input type="password" id="su-pass" required></label><br><br>
+      <label><input type="checkbox" id="su-terms"> I agree to terms</label><br><br>
+      <button type="submit" class="btn primary">Sign Up</button>
+    </form>
+    <p style="margin-top:12px">Already have an account? <a href="login.html">Sign in</a></p>
+  </main>
+  <script>
+    document.getElementById('signup-form')?.addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('su-name').value.trim();
+      const email = document.getElementById('su-email').value.toLowerCase().trim();
+      const password = document.getElementById('su-pass').value;
+      const termsAccepted = document.getElementById('su-terms').checked;
+
+      if (!termsAccepted) {
+        alert('You must agree to the terms to create an account.');
+        return;
+      }
+
+      const users = JSON.parse(localStorage.getItem('amazon_clone_users') || '{}');
+      if (users[email]) {
+        alert('An account with this email already exists. Please sign in or use another email.');
+        return;
+      }
+
+      users[email] = { name, pass: password };
+      localStorage.setItem('amazon_clone_users', JSON.stringify(users));
+      alert('Account created. You can now sign in.');
+      if (window.spaNavigate) window.spaNavigate('login.html'); else location.href = 'login.html';
+    });
+  </script>
+</body>
+</html>

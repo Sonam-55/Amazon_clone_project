@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Amazon Clone - Home</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-search">
+     <a href="index.html" style="display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:white;font-size:32px;font-weight:700;line-height:1;font-family:Arial,sans-serif;">
+  amazon
+  <svg viewBox="0 0 100 25" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:95px;height:20px;margin-top:-2px;">
+    <path d="M10 10 C35 25,65 25,90 10" fill="none" stroke="#ff9900" stroke-width="4" stroke-linecap="round"/>
+    <path d="M82 8 L92 10 L84 17" fill="none" stroke="#ff9900" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</a>
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="Search products, brands and more">
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+    <div class="header-right">
+      <nav class="header-actions">
+        <a href="index.html" class="btn link">🏠 Home</a>
+        <a href="signup.html" class="btn link">Sign Up</a>
+        <a href="cart.html" class="cart-link">
+          <span class="cart-icon">🛒</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <nav class="categories">
+    <ul>
+      <li><a href="cosmetics.html">Cosmetics</a></li>
+      <li><a href="electronics.html">Electronics</a></li>
+      <li><a href="fashion-men.html">Fashion – Men</a></li>
+      <li><a href="fashion-women.html">Fashion – Women</a></li>
+      <li><a href="cars.html">Cars</a></li>
+      <li><a href="bikes.html">Bikes</a></li>
+      <li><a href="bedding-decor.html">Bedding & Decor</a></li>
+      <li><a href="appliances.html">Appliances</a></li>
+      <li><a href="fitness.html">Fitness</a></li>
+      <li><a href="automotive.html">Automotive</a></li>
+     </ul>
+  </nav>
+
+  <!-- Hero Slider (original structure) -->
+  <section class="hero">
+    <div class="slider" id="slider">
+      <button class="slider-btn prev" id="prev-slide">‹</button>
+      <div class="slides" id="slides" style="transform: translateX(0%);">
+        <div class="slide" style="background: rgb(54,69,79);">
+          <div style="display:flex;gap:20px;align-items:center;justify-content:center;width:100%">
+            <img src="../images/61Qk3p2fXQL._AC_UY327_FMwebp_QL65_.jpg" alt="Top Deals — Save Today" style="height:140px;object-fit:cover;border-radius:4px">
+            <div style="font-weight:700;color:#fff">Top Deals — Save Today</div>
+          </div>
+        </div>
+        <div class="slide" style="background: rgb(30,58,138);">
+          <div style="display:flex;gap:20px;align-items:center;justify-content:center;width:100%">
+            <img src="../images/71T2M3bz77L._AC_UL450_SR450,320_.jpg" alt="New Arrivals" style="height:140px;object-fit:cover;border-radius:4px">
+            <div style="font-weight:700;color:#fff">New Arrivals</div>
+          </div>
+        </div>
+        <div class="slide" style="background: rgb(139,43,226);">
+          <div style="display:flex;gap:20px;align-items:center;justify-content:center;width:100%">
+            <img src="../images/71QfC+NELFL._AC_UL450_SR450,320_.jpg" alt="Home Essentials" style="height:140px;object-fit:cover;border-radius:4px">
+            <div style="font-weight:700;color:#fff">Home Essentials</div>
+          </div>
+        </div>
+      </div>
+      <button class="slider-btn next" id="next-slide">›</button>
+    </div>
+  </section>
+
+  <!-- Featured Products (new layout) -->
+  <section class="products-section">
+    <div class="products-header">
+      <h2>Featured Products</h2>
+      <div class="products-scroll-controls">
+        <button id="scroll-left" class="scroll-btn">‹</button>
+        <button id="scroll-right" class="scroll-btn">›</button>
+      </div>
+    </div>
+
+    <div id="products-grid" class="products-grid scrollable">
+      <div class="card">
+        <img src="../images/517lSvEVVsL._AC_UY327_FMwebp_QL65_.jpg" alt="Wireless Headphones">
+        <div class="title">Wireless Headphones</div>
+        <div class="price">$ 59.99</div>
+        <div class="rating">★★★★ <span class="muted">4.4</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="p1" data-name="Wireless Headphones" data-price="59.99" data-img="https://m.media-amazon.com/images/I/517lSvEVVsL._AC_UY327_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/71tkAAxauUL._AC_UY327_FMwebp_QL65_.jpg" alt="Smartwatch">
+        <div class="title">Smartwatch</div>
+        <div class="price">$ 129.99</div>
+        <div class="rating">★★★★ <span class="muted">4.2</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="p2" data-name="Smartwatch" data-price="129.99" data-img="https://m.media-amazon.com/images/I/71tkAAxauUL._AC_UY327_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/71wAXhzCmnS._AC_UY327_FMwebp_QL65_.jpg" alt="Bluetooth Speaker">
+        <div class="title">Bluetooth Speaker</div>
+        <div class="price">$ 45.00</div>
+        <div class="rating">★★★★ <span class="muted">4.3</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="p3" data-name="Bluetooth Speaker" data-price="45.00" data-img="https://m.media-amazon.com/images/I/71wAXhzCmnS._AC_UY327_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/61rS2NX1vyL._AC_UY327_FMwebp_QL65_.jpg" alt="USB-C Cable Pack">
+        <div class="title">USB-C Cable Pack</div>
+        <div class="price">$ 12.99</div>
+        <div class="rating">★★★★ <span class="muted">4.1</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="p4" data-name="USB-C Cable Pack" data-price="12.99" data-img="https://m.media-amazon.com/images/I/61rS2NX1vyL._AC_UY327_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/51-0Yb6kfJL._AC_UL480_FMwebp_QL65_.jpg" alt="Hydrating Face Serum">
+        <div class="title">Hydrating Face Serum</div>
+        <div class="price">$ 24.99</div>
+        <div class="rating">★★★★★ <span class="muted">4.6</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="c1" data-name="Hydrating Face Serum" data-price="24.99" data-img="https://m.media-amazon.com/images/I/51-0Yb6kfJL._AC_UL480_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/51qZKklPkUL._AC_UL480_FMwebp_QL65_.jpg" alt="Matte Lipstick Set">
+        <div class="title">Matte Lipstick Set</div>
+        <div class="price">$ 19.99</div>
+        <div class="rating">★★★★ <span class="muted">4.3</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="c2" data-name="Matte Lipstick Set" data-price="19.99" data-img="https://m.media-amazon.com/images/I/51qZKklPkUL._AC_UL480_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/51YTdG8RPSL._AC_UL480_FMwebp_QL65_.jpg" alt="Moisturizing Cream">
+        <div class="title">Moisturizing Cream</div>
+        <div class="price">$ 29.99</div>
+        <div class="rating">★★★★★ <span class="muted">4.5</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="c3" data-name="Moisturizing Cream" data-price="29.99" data-img="https://m.media-amazon.com/images/I/51YTdG8RPSL._AC_UL480_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/61SRdzgwPTL._AC_UY327_FMwebp_QL65_.jpg" alt="Portable Charger">
+        <div class="title">Portable Charger</div>
+        <div class="price">$ 22.99</div>
+        <div class="rating">★★★★ <span class="muted">4.2</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="p5" data-name="Portable Charger" data-price="22.99" data-img="https://m.media-amazon.com/images/I/61SRdzgwPTL._AC_UY327_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/51J1tnBewIL._AC_UY327_FMwebp_QL65_.jpg" alt="Gaming Mouse">
+        <div class="title">Gaming Mouse</div>
+        <div class="price">$ 34.99</div>
+        <div class="rating">★★★★ <span class="muted">4.3</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="p6" data-name="Gaming Mouse" data-price="34.99" data-img="https://m.media-amazon.com/images/I/51J1tnBewIL._AC_UY327_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/616LbNsSdGL._AC_UY327_FMwebp_QL65_.jpg" alt="Laptop Stand">
+        <div class="title">Laptop Stand</div>
+        <div class="price">$ 27.50</div>
+        <div class="rating">★★★☆ <span class="muted">4.0</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="p7" data-name="Laptop Stand" data-price="27.50" data-img="https://m.media-amazon.com/images/I/616LbNsSdGL._AC_UY327_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../images/51LVCgGG5DL._AC_UY327_FMwebp_QL65_.jpg" alt="Wireless Charger Pad">
+        <div class="title">Wireless Charger Pad</div>
+        <div class="price">$ 18.99</div>
+        <div class="rating">★★★★ <span class="muted">4.1</span></div>
+        <div class="actions">
+          <button class="btn primary add-btn" data-id="p8" data-name="Wireless Charger Pad" data-price="18.99" data-img="https://m.media-amazon.com/images/I/51LVCgGG5DL._AC_UY327_FMwebp_QL65_.jpg">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="best-sellers">
+    <h2>Best Sellers</h2>
+    <div class="grid">
+      <div class="product-card" data-id="b1" data-name="Best 1" data-price="59.99">
+        <img src="../images/41cSpRScVlL._SR480,440_AC_.jpg" alt="best1">
+        <h3>Best 1</h3>
+        <p class="price">$ 59.99</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+      <div class="product-card" data-id="b2" data-name="Best 2" data-price="89.99">
+        <img src="../images/Nazar-Buta-Cotton-Saree_grande.jpg" alt="best2">
+        <h3>Best 2</h3>
+        <p class="price">$ 89.99</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+      <div class="product-card" data-id="b3" data-name="Best 3" data-price="39.99">
+        <img src="../images/Shoes_lifestyle.jpg" alt="best3">
+        <h3>Best 3</h3>
+        <p class="price">$ 39.99</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+      <div class="product-card" data-id="b4" data-name="Best 4" data-price="19.99">
+        <img src="../images/71p-yAoviiL._AC_UL450_SR450,320_.jpg" alt="best4">
+        <h3>Best 4</h3>
+        <p class="price">$ 19.99</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="deals">
+    <h2>Deals & Recommended</h2>
+    <div class="grid deals-grid">
+      <div class="product-card sale" data-id="d1" data-name="Deal 1" data-price="14.99">
+        <img src="../images/7130RwDqaOL._AC_UL450_SR450,320_.jpg" alt="deal1">
+        <h3>Deal 1</h3>
+        <p class="price"><span class="orig">$ 29.99</span> $ 14.99</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+      <div class="product-card sale" data-id="d2" data-name="Deal 2" data-price="24.99">
+        <img src="../images/617DcZQ4pjL._AC_UL450_SR450,320_.jpg" alt="deal2">
+        <h3>Deal 2</h3>
+        <p class="price"><span class="orig">$ 49.99</span> $ 24.99</p>
+        <button class="add-to-cart">Add to cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Sections -->
+  <section id="category-sections" class="category-sections container">
+    <section class="category-section">
+      <div class="section-header"><h3>Cosmetics</h3></div>
+      <div class="section-grid">
+        <div class="section-card">
+          <img src="../images/41SnWhVLW0L._SY300_SX300_QL70_FMwebp_.jpg" alt="Hydrating Face Serum">
+          <div class="title">Hydrating Face Serum</div>
+          <div class="price">$ 24.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="c1" data-name="Hydrating Face Serum" data-price="24.99" data-img="images/product1.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/610yPNmrBOL._AC_UL480_FMwebp_QL65_.jpg" alt="Eye Cream">
+          <div class="title">Eye Cream</div>
+          <div class="price">$ 15.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="c4" data-name="Eye Cream" data-price="15.99" data-img="images/product4.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/41123zbLD6L._AC_UL480_FMwebp_QL65_.jpg" alt="Facial Cleanser">
+          <div class="title">Facial Cleanser</div>
+          <div class="price">$ 12.50</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="c5" data-name="Facial Cleanser" data-price="12.50" data-img="images/product2.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/61UGAajCkwL._AC_UL480_FMwebp_QL65_.jpg" alt="Sunscreen SPF50">
+          <div class="title">Sunscreen SPF50</div>
+          <div class="price">$ 9.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="c6" data-name="Sunscreen SPF50" data-price="9.99" data-img="images/product3.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/61LEPwecRdS._AC_UL480_FMwebp_QL65_.jpg" alt="Face Mask Pack">
+          <div class="title">Face Mask Pack</div>
+          <div class="price">$ 7.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="c7" data-name="Face Mask Pack" data-price="7.99" data-img="images/product1.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/51eIttaD61L._AC_UL480_FMwebp_QL65_.jpg" alt="Matte Lipstick Set">
+          <div class="title">Matte Lipstick Set</div>
+          <div class="price">$ 19.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="c2" data-name="Matte Lipstick Set" data-price="19.99" data-img="images/product2.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/71PrL7LG07L._AC_UL480_FMwebp_QL65_.jpg" alt="Moisturizing Cream">
+          <div class="title">Moisturizing Cream</div>
+          <div class="price">$ 29.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="c3" data-name="Moisturizing Cream" data-price="29.99" data-img="images/product3.svg">Add</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-section">
+      <div class="section-header"><h3>Electronics</h3></div>
+      <div class="section-grid">
+        <div class="section-card">
+          <img src="../images/61L4SkS7w2L._AC_UY327_FMwebp_QL65_.jpg" alt="Wireless Headphones">
+          <div class="title">Wireless Headphones</div>
+          <div class="price">$ 59.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="p1" data-name="Wireless Headphones" data-price="59.99" data-img="images/product1.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/41hcgJCgliL._AC_UY327_FMwebp_QL65_.jpg" alt="Noise Cancelling Earbuds">
+          <div class="title">Noise Cancelling Earbuds</div>
+          <div class="price">$ 79.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="e4" data-name="Noise Cancelling Earbuds" data-price="79.99" data-img="images/product2.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/615Y5Xa5ZDL._AC_UL480_FMwebp_QL65_.jpg" alt="USB Microphone">
+          <div class="title">USB Microphone</div>
+          <div class="price">$ 49.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="e5" data-name="USB Microphone" data-price="49.99" data-img="images/product3.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/71qnZFqFM9L._AC_UY327_FMwebp_QL65_.jpg" alt="Webcam">
+          <div class="title">HD Webcam</div>
+          <div class="price">$ 39.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="e6" data-name="HD Webcam" data-price="39.99" data-img="images/product4.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/51ayHqRG5+L._AC_UY327_FMwebp_QL65_.jpg" alt="Bluetooth Adapter">
+          <div class="title">Bluetooth Adapter</div>
+          <div class="price">$ 11.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="e7" data-name="Bluetooth Adapter" data-price="11.99" data-img="images/product1.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/71UdDIKDlEL._AC_UY327_FMwebp_QL65_.jpg" alt="Smartwatch">
+          <div class="title">Smartwatch</div>
+          <div class="price">$ 129.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="p2" data-name="Smartwatch" data-price="129.99" data-img="images/product2.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/51Rwitkwm2L._AC_UY327_FMwebp_QL65_.jpg" alt="Bluetooth Speaker">
+          <div class="title">Bluetooth Speaker</div>
+          <div class="price">$ 45.00</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="p3" data-name="Bluetooth Speaker" data-price="45.00" data-img="images/product3.svg">Add</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-section">
+      <div class="section-header"><h3>Phone</h3></div>
+      <div class="section-grid">
+        <div class="section-card">
+          <img src="../images/51FgDipEA3L._AC_UY327_FMwebp_QL65_.jpg" alt="Smartphone X">
+          <div class="title">Smartphone X</div>
+          <div class="price">$ 699.00</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="ph1" data-name="Smartphone X" data-price="699" data-img="images/product1.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/51baALI0DaL._AC_UY327_FMwebp_QL65_.jpg" alt="Phone Case">
+          <div class="title">Phone Case</div>
+          <div class="price">$ 14.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="ph2" data-name="Phone Case" data-price="14.99" data-img="images/product2.svg">Add</button></div>
+        </div>
+        <div class="section-card">
+          <img src="../images/61R71E2IbwL._AC_UY327_FMwebp_QL65_.jpg" alt="Screen Protector">
+          <div class="title">Screen Protector</div>
+          <div class="price">$ 9.99</div>
+          <div style="margin-top:6px"><button class="btn primary add-btn" data-id="ph3" data-name="Screen Protector" data-price="9.99" data-img="images/product3.svg">Add</button></div>
+        </div>
+          <div class="section-card">
+            <img src="../images/f2f12b9b-2f34-414e-b298-01e0cd7f97fd._CR0,0,1200,628_SX810_CB1169409_QL70_.jpg" alt="Wireless Earbuds">
+            <div class="title">Wireless Earbuds</div>
+            <div class="price">$ 49.99</div>
+            <div style="margin-top:6px"><button class="btn primary add-btn" data-id="ph4" data-name="Wireless Earbuds" data-price="49.99" data-img="images/product2.svg">Add</button></div>
+          </div>
+          <div class="section-card">
+            <img src="../images/61Blek+TonL._AC_UY327_FMwebp_QL65_.jpg" alt="Fast Charger">
+            <div class="title">Fast Charger</div>
+            <div class="price">$ 14.99</div>
+            <div style="margin-top:6px"><button class="btn primary add-btn" data-id="ph5" data-name="Fast Charger" data-price="14.99" data-img="images/product3.svg">Add</button></div>
+          </div>
+          <div class="section-card">
+            <img src="../images/718qea4TVKL._AC_UY327_FMwebp_QL65_.jpg" alt="Phone Gimbal">
+            <div class="title">Phone Gimbal</div>
+            <div class="price">$ 89.99</div>
+            <div style="margin-top:6px"><button class="btn primary add-btn" data-id="ph6" data-name="Phone Gimbal" data-price="89.99" data-img="images/product4.svg">Add</button></div>
+          </div>
+          <div class="section-card">
+            <img src="../images/61IT6XDX+AL._AC_UY327_FMwebp_QL65_.jpg" alt="Magnet Mount">
+            <div class="title">Magnet Mount</div>
+            <div class="price">$ 9.99</div>
+            <div style="margin-top:6px"><button class="btn primary add-btn" data-id="ph7" data-name="Magnet Mount" data-price="9.99" data-img="images/product1.svg">Add</button></div>
+          </div>
+      </div>
+    </section>
+  </section>
+
+  <div class="section-header"><h3>Brand Deals</h3></div> 
+  <section class="brand-deals container">
+     
+  <section>
+    <h3>Boat</h3>
+
+    <div class="brand-grid">
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/71qedw-kh+L._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Earbuds">
+        <div class="title">Boat Earbuds</div>
+        <div class="price">$ 29.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat1"
+          data-name="Boat Earbuds"
+          data-price="29.99"
+          data-img="https://m.media-amazon.com/images/I/71qedw-kh+L._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/81aQh6koT9L._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Speaker">
+        <div class="title">Boat Speaker</div>
+        <div class="price">$ 39.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat2"
+          data-name="Boat Speaker"
+          data-price="39.99"
+          data-img="https://m.media-amazon.com/images/I/81aQh6koT9L._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/71JaNi+RfrL._AC_CR0%2C0%2C0%2C0_SX615_SY462_.jpg" alt="Boat Watch">
+        <div class="title">Boat Smart Watch</div>
+        <div class="price">$ 49.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat3"
+          data-name="Boat Smart Watch"
+          data-price="49.99"
+          data-img="https://m.media-amazon.com/images/I/71JaNi+RfrL._AC_CR0%2C0%2C0%2C0_SX615_SY462_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/61jzBtqSF-L._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Cable">
+        <div class="title">Boat Cable</div>
+        <div class="price">$ 9.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat4"
+          data-name="Boat Cable"
+          data-price="9.99"
+          data-img="https://m.media-amazon.com/images/I/61jzBtqSF-L._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+    </div>
+  </section>
+  <section>
+    <h3>Nike</h3>
+
+    <div class="brand-grid">
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/shopping.jpg" alt="Boat Earbuds">
+        <div class="title">Boat Earbuds</div>
+        <div class="price">$ 29.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat1"
+          data-name="Boat Earbuds"
+          data-price="29.99"
+          data-img="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTiDvcl1FOePKY55DcgbCj1QMvXXqqxpnQL79p3CbLcp-2oITlk2aXuZ8YPGgS1jnHOAuj0g78GU4mfXjQy4XCPirl1hwRoxihb4fqdbw5qrr1rHFjLKPSU6ho50ge5401df3nO5mc&usqp=CAc">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/71UM9cR4f7L._AC_UL480_FMwebp_QL65_.jpg" alt="Boat Speaker">
+        <div class="title">Nike Women Lace Up Running Shoes</div>
+        <div class="price">$ 39.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat2"
+          data-name="Nike Women Lace Up Running Shoes"
+          data-price="39.99"
+          data-img="https://m.media-amazon.com/images/I/71UM9cR4f7L._AC_UL480_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/511kP9LnqDL._AC_UL480_FMwebp_QL65_.jpg" alt="Boat Watch">
+        <div class="title">Nike - Gold Edition 200 Ml, Men'S Perfume</div>
+        <div class="price">$ 49.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat3"
+          data-name="Nike - Gold Edition 200 Ml, Men'S Perfume"
+          data-price="49.99"
+          data-img="https://m.media-amazon.com/images/I/511kP9LnqDL._AC_UL480_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/71CT39WzTtL._AC_UL480_FMwebp_QL65_.jpg" alt="Boat Cable">
+        <div class="title">Men Running Shoes</div>
+        <div class="price">$ 9.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat4"
+          data-name="Men Running Shoes"
+          data-price="9.99"
+          data-img="https://m.media-amazon.com/images/I/71CT39WzTtL._AC_UL480_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+    </div>
+</section>
+
+<section>  
+    <h3>Louis Philippe</h3>   
+
+    <div class="brand-grid">
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/513cxRfvH-L._AC_UL480_FMwebp_QL65_.jpg" alt="Boat Earbuds">
+        <div class="title">Louis Philippe Men's Slim Fit Polo T-Shirt</div>
+        <div class="price">$ 29.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat1"
+          data-name="Louis Philippe Men's Slim Fit Polo T-Shirt"
+          data-price="29.99"
+          data-img="https://m.media-amazon.com/images/I/513cxRfvH-L._AC_UL480_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/51tx199AkoL._AC_UL480_FMwebp_QL65_.jpg" alt="Boat Speaker">
+        <div class="title">Louis Philippe Men Solid Formal Italian Leather</div>
+        <div class="price">$ 39.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat2"
+          data-name="Louis Philippe Men Solid Formal Italian Leather"
+          data-price="39.99"
+          data-img="https://m.media-amazon.com/images/I/51tx199AkoL._AC_UL480_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/51tEujSd8aL._AC_UL480_FMwebp_QL65_.jpg" alt="Boat Watch">
+        <div class="title">Men Leather Formal Shoes</div>
+        <div class="price">$ 49.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat3"
+          data-name="Men Leather Formal Shoes"
+          data-price="49.99"
+          data-img="https://m.media-amazon.com/images/I/51tEujSd8aL._AC_UL480_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/51tizbxaxvL._AC_UL480_FMwebp_QL65_.jpg" alt="Boat Cable">
+        <div class="title">Men's Slim Fit Mid Rise Tapered 100% Cotton Chinos</div>
+        <div class="price">$ 9.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat4"
+          data-name="Men's Slim Fit Mid Rise Tapered 100% Cotton Chinos"
+          data-price="9.99"
+          data-img="https://m.media-amazon.com/images/I/51tizbxaxvL._AC_UL480_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+    </div>
+</section>
+
+<section>
+    <h3>Samsung</h3>
+
+    <div class="brand-grid">
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/61FcXMhjr8L._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Earbuds">
+        <div class="title">Galaxy M36 5G</div>
+        <div class="price">$ 29.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat1"
+          data-name="Galaxy M36 5G"
+          data-price="29.99"
+          data-img="https://m.media-amazon.com/images/I/61FcXMhjr8L._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/714DutH6IBL._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Speaker">
+        <div class="title">Galaxy S24 5G AI Smartphone</div>
+        <div class="price">$ 39.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat2"
+          data-name="Galaxy S24 5G AI Smartphone"
+          data-price="39.99"
+          data-img="https://m.media-amazon.com/images/I/714DutH6IBL._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/71-d7XDbhIL._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Watch">
+        <div class="title">Galaxy S25 Ultra 5G AI Smartphone</div>
+        <div class="price">$ 49.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat3"
+          data-name="Galaxy S25 Ultra 5G AI Smartphone"
+          data-price="49.99"
+          data-img="https://m.media-amazon.com/images/I/71-d7XDbhIL._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/51VfGGh7quL._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Cable">
+        <div class="title">Galaxy A35 5G</div>
+        <div class="price">$ 9.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat4"
+          data-name="Galaxy A35 5G"
+          data-price="99.99"
+          data-img="https://m.media-amazon.com/images/I/51VfGGh7quL._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+    </div>
+</section>
+
+<section>
+    <h3>Apple</h3>
+
+    <div class="brand-grid">
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/71JGCn1z1TL._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Earbuds">
+        <div class="title">iPhone 17 Pro 256 GB</div>
+        <div class="price">$ 29.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat1"
+          data-name="iPhone 17 Pro 256 GB"
+          data-price="29.99"
+          data-img="https://m.media-amazon.com/images/I/71JGCn1z1TL._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/317eB4+yU6L._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Speaker">
+        <div class="title">EarPods with Lightning Connector</div>
+        <div class="price">$ 39.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat2"
+          data-name="EarPods with Lightning Connector"
+          data-price="39.99"
+          data-img="https://m.media-amazon.com/images/I/317eB4+yU6L._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+      <div class="section-card" style="background-color:#b7b4b4af">
+        <img src="../images/711NKCLZfaL._AC_UY327_FMwebp_QL65_.jpg" alt="Boat Watch">
+        <div class="title">Apple 2025 MacBook Air</div>
+        <div class="price">$ 49.99</div>
+        <button class="btn primary add-btn"
+          data-id="boat3"
+          data-name="Apple 2025 MacBook Air"
+          data-price="49.99"
+          data-img="https://m.media-amazon.com/images/I/711NKCLZfaL._AC_UY327_FMwebp_QL65_.jpg">Add</button>
+      </div>
+
+
+    </div>
+</section>
+
+</section>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <button class="back-top" type="button">Back to top</button>
+    </div>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h4>Get to Know Us</h4>
+        <ul>
+          <li><a href="index.html">About Amazon Clone</a></li>
+          <li><a href="index.html">Careers</a></li>
+          <li><a href="index.html">Press Releases</a></li>
+          <li><a href="index.html">Amazon Science</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect with Us</h4>
+        <ul>
+          <li><a href="https://www.facebook.com" target="_blank" rel="noreferrer">Facebook</a></li>
+          <li><a href="https://twitter.com" target="_blank" rel="noreferrer">Twitter</a></li>
+          <li><a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Make Money with Us</h4>
+        <ul>
+          <li><a href="index.html">Sell on Amazon</a></li>
+          <li><a href="index.html">Sell under Amazon Accelerator</a></li>
+          <li><a href="index.html">Advertise Your Products</a></li>
+          <li><a href="index.html">Amazon Pay on Merchants</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Let Us Help You</h4>
+        <ul>
+          <li><a href="index.html">Your Account</a></li>
+          <li><a href="cart.html">Returns Centre</a></li>
+          <li><a href="index.html">Recalls and Product Safety Alerts</a></li>
+          <li><a href="index.html">Amazon App Download</a></li>
+          <li><a href="index.html">Help</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-middle">
+      <div class="footer-logo">amazon</div>
+      <div class="footer-actions">
+        <button class="footer-btn" type="button"><span class="footer-btn-icon">🌐</span> English</button>
+        <button class="footer-btn" type="button"><span class="footer-btn-icon">🇮🇳</span> India</button>
+      </div>
+    </div>
+    <div class="footer-links-grid">
+      <a class="footer-link-card" href="https://www.abebooks.com" target="_blank" rel="noreferrer">
+        <span class="footer-link-title">AbeBooks</span>
+        <span class="footer-link-desc">Books, art & collectibles</span>
+      </a>
+      <a class="footer-link-card" href="https://aws.amazon.com" target="_blank" rel="noreferrer">
+        <span class="footer-link-title">Amazon Web Services</span>
+        <span class="footer-link-desc">Scalable cloud computing services</span>
+      </a>
+      <a class="footer-link-card" href="https://www.audible.com" target="_blank" rel="noreferrer">
+        <span class="footer-link-title">Audible</span>
+        <span class="footer-link-desc">Download audio books</span>
+      </a>
+      <a class="footer-link-card" href="https://www.imdb.com" target="_blank" rel="noreferrer">
+        <span class="footer-link-title">IMDb</span>
+        <span class="footer-link-desc">Movies, TV & celebrities</span>
+      </a>
+      <a class="footer-link-card" href="https://www.shopbop.com" target="_blank" rel="noreferrer">
+        <span class="footer-link-title">Shopbop</span>
+        <span class="footer-link-desc">Designer fashion brands</span>
+      </a>
+      <a class="footer-link-card" href="https://www.amazon.in/business" target="_blank" rel="noreferrer">
+        <span class="footer-link-title">Amazon Business</span>
+        <span class="footer-link-desc">Everything for your business</span>
+      </a>
+      <a class="footer-link-card" href="https://music.amazon.com" target="_blank" rel="noreferrer">
+        <span class="footer-link-title">Amazon Music</span>
+        <span class="footer-link-desc">Stream millions of songs</span>
+      </a>
+    </div>
+    <p>© 2026 Amazon Clone. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
