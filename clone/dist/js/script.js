@@ -320,6 +320,7 @@ window.initHeroSlider = initHeroSlider;
         img.style.objectFit = 'contain';
         img.removeEventListener('error', onErr);
       });
+      // If already failed to load
       if (img.complete && img.naturalWidth === 0) {
         img.src = placeholder;
       }
@@ -327,5 +328,6 @@ window.initHeroSlider = initHeroSlider;
   }
 
   document.addEventListener('DOMContentLoaded', applyFallback);
+  // also run after a short delay for dynamically-inserted pages
   setTimeout(applyFallback, 500);
 })();
